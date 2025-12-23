@@ -13,8 +13,8 @@ public class PembahasanUTSC1 {
         System.out.print("Tolong masukkan Tunjangan Makan: ");
         tunjanganMakan = ns.nextDouble();
     }
-    public float potonganGajiPokok (float gaji) {
-        return gaji * 0.90f;
+    public double potonganGajiPokok (double gaji) {
+        return gaji * 0.90;
     }
     public double hitungGajiBersih (double x, double y, double z) {
         return x + y + z;
@@ -24,8 +24,11 @@ public class PembahasanUTSC1 {
     }
     public static void main(String[] args) {
         PembahasanUTSC1 obj = new PembahasanUTSC1();
+        System.out.println("1. Hitung Gaji Pokok Bulanan");
+        System.out.println("2. Hitung Gaji Pokok Tahunan");
+        System.out.println("3. Hitung Potongan Kesehatan Setahun");
         obj.inputData();
-        obj.gajiPokok = obj.potonganGajiPokok(900000f);
+        obj.gajiPokok = obj.potonganGajiPokok(obj.gajiPokok);
         
         obj.tampilkanData(obj.hitungGajiBersih(obj.gajiPokok, obj.tunjanganTransport, obj.tunjanganMakan));
 
